@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"vm-site","runtimeExecutable":"python3","runtimeArgs":["serve.py","4322"],"port":4322}]}
