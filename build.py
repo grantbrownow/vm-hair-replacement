@@ -179,7 +179,7 @@ def header(path):
         '<a href="%s"%s>%s</a>' % (h, cur if h == path else "", t) for h, t in NAV
     )
     mlinks = "".join(f'<a href="{h}">{t}</a>' for h, t in NAV) + '<a href="/#consult">Book a free consultation</a>'
-    return f"""<div class="topline"><div class="wrap"><span>Free, private consultations for men and women</span><span>Call or text <a href="tel:{BIZ['phone_tel']}">{BIZ['phone_display']}</a></span></div></div>
+    return f"""<div class="topline"><div class="wrap"><span>Mention the website and get $100 toward your hair replacement</span><span>Call or text <a href="tel:{BIZ['phone_tel']}">{BIZ['phone_display']}</a></span></div></div>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Vernon Martin Salon, hair replacement home"><img src="/img/vm-logo.png" alt="Vernon Martin Salon" width="340" height="116"></a>
@@ -209,6 +209,7 @@ CONSULT = f"""<section class="section section--ink" id="consult" aria-labelledby
           </tbody></table>
         </li>
       </ul>
+      <p class="offer"><strong>$100 toward your hair replacement.</strong> Mention the website when you book and Vernon will take $100 off your hair replacement.</p>
       <p style="margin-top:22px;color:#cfe6ea">The salon is in Dunnellon, about a 30 minute drive west of Ocala, and we accept CareCredit if you would like to spread out the cost.</p>
     </div>
     <div class="form">
